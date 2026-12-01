@@ -1,9 +1,9 @@
 {
   "_note": "Written by scripts/fetch-google-reviews.mjs from Google. Do not edit by hand: the daily refresh overwrites it, and Google's terms do not allow changing review content. The 'source' field says which API it came from.",
   "source": "google-places",
-  "fetchedAt": "2026-11-25T03:01:44.505Z",
+  "fetchedAt": "2026-12-01T08:57:17.964Z",
   "averageRating": 5,
-  "totalReviewCount": 118,
+  "totalReviewCount": 120,
   "reviews": [
     {
       "id": "places/ChIJubVZL3m9ZQERNCpHxuYONNQ/reviews/Ci9DQUlRQUNvZENodHljRjlvT21aTWVtWllZMjV2T0Rsb2F6Tk9VM1U0VjFRNVlXYxAB",
