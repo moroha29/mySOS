@@ -1,7 +1,7 @@
 {
   "_note": "Written by scripts/fetch-google-reviews.mjs from Google. Do not edit by hand: the daily refresh overwrites it, and Google's terms do not allow changing review content. The 'source' field says which API it came from.",
   "source": "google-places",
-  "fetchedAt": "2026-12-06T00:57:27.593Z",
+  "fetchedAt": "2026-12-08T06:26:32.959Z",
   "averageRating": 5,
   "totalReviewCount": 120,
   "reviews": [
@@ -30,12 +30,12 @@
       "createTime": "2026-09-28T15:00:47.854315Z"
     },
     {
-      "id": "places/ChIJubVZL3m9ZQERNCpHxuYONNQ/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tNemRYaHFjakF5YVRGb2QzUXdjbVJ1TlZWdVgzYxAB",
-      "author": "Mihika Joshi",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjU3uCZWAZjGI96OFwLaVGUNdYsO9ZbmrimfgoUxo0sR6XUM5ImF=s128-c0x00000000-cc-rp-mo",
+      "id": "places/ChIJubVZL3m9ZQERNCpHxuYONNQ/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xkSldYZFVkMGN4Y0VaMGJpMTVkbFpXUWtsdFFsRRAB",
+      "author": "Serena Wee",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVFR0hVG3TKi8ntKSvPJA5c9RD3vSJ58U2MasRYK2WIXeeLKfdO=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
-      "text": "Really good service. Owen helped me out with my shirts and was available around the clock. He even helped me improve the quality of my images that were originally not very good.",
-      "createTime": "2026-08-19T16:26:03.161909660Z"
+      "text": "Good for school jackets and managed to find a affordable and low quality supplier so that we can order for our cca members! customer service is great too",
+      "createTime": "2026-07-27T03:38:03.291476281Z"
     },
     {
       "id": "places/ChIJubVZL3m9ZQERNCpHxuYONNQ/reviews/Ci9DQUlRQUNvZENodHljRjlvT2twaldHSklVMmhGVkU5UE1tRmtla05TWjBoamJGRRAB",
